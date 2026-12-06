@@ -20,12 +20,7 @@ Nsay is a very small, bare-bones cowsay-like program.
 ```
 
 ## Installation
-Clone the repository, get module updates, code scanning.
-
-If you get errors, either the binary is not an executable (Permissions), \
-or the dependencies for the module are out of date (dependabot).
-
-To fix this, run the following from inside the project's folder:
+Clone the repository and update module dependencies:
 ```bash
 go get -u ./... && go mod tidy
 ```
