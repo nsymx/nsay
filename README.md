@@ -22,6 +22,9 @@ Nsay is a very small, bare-bones cowsay-like program.
 ## Installation
 Clone the repository and update module dependencies:
 ```bash
+git clone --depth=1 https://github.com/nsymx/nsay.git
+
+cd nsay
 go get -u ./... && go mod tidy
 ```
 
