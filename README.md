@@ -5,9 +5,9 @@ Nsay is a very small, bare-bones cowsay-like program.
  ──────────────╮
 | Hello, world |
 ╰──────────────
-         \     /         
+         \              
           \
-             /
+             
         /\_____/\
        /         \
        ] |X   X| [
